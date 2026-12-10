@@ -383,7 +383,7 @@ const exp=[
 ['Teaching','Apr 2011 – Feb 2020','Assistant Professor (CSE)','Dream Institute of Technology','Teaching, student mentoring and hackathon coordination.']];
 document.getElementById('expList').innerHTML=exp.map(e=>`<div class="card reveal"><span class="tag">${esc(e[0])}</span><span class="tag g">${esc(e[1])}</span><h3>${esc(e[2])}</h3><p style="color:var(--acc);font-weight:600;margin-bottom:6px">${esc(e[3])}</p><p>${esc(e[4])}</p></div>`).join('');
 
-const col=[['Dr. Biswarup Ghosh','CEO, GIAST Inc., USA'],['Dr. Pethuru Raj','Chief Architect, Edge AI, Reliance Jio Platforms'],['Mr. Soumen Sardar','Data Science Lead, Smiths Detection'],['Mr. Koushik Deb','Senior System Engineer, Harman Kardon']];
+const col=[['Dr. Biswarup Ghosh','CEO, GIAST Inc., USA'],['Dr. Pethuru Raj','Director, Haasutech AI Ltd.'],['Mr. Soumen Sardar','Data Science Lead, Smiths Detection'],['Mr. Koushik Deb','Senior System Engineer, Harman Kardon']];
 document.getElementById('collab').innerHTML=col.map(c=>`<div class="card reveal"><p style="color:#fff;font-weight:700;font-family:Sora,Inter,sans-serif">${esc(c[0])}</p><p class="mute" style="font-size:14px;margin-top:4px">${esc(c[1])}</p></div>`).join('');
 
 const star='<svg viewBox="0 0 24 24"><defs><linearGradient id="sg" x1="0" x2="1"><stop offset="0" stop-color="#67e8f9"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><circle cx="12" cy="9" r="6.5" fill="none" stroke="url(#sg)" stroke-width="1.8"/><path d="M8.5 14.5 7 22l5-2.6 5 2.6-1.5-7.5" fill="none" stroke="url(#sg)" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="9" r="2.4" fill="#67e8f9"/></svg>';
